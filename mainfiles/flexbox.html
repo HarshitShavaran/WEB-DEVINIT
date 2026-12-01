@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Explained</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    code {
+      background: #f3b7b7;
+      padding: 2px 5px;
+    }
+
+    .demo {
+      display: flex;
+      justify-content: end;
+      align-items: end;
+      flex-direction: column-reverse
+      ;
+      gap: 10px;
+      min-height: 150px;
+      padding: 10px;
+      border: 2px solid #333;
+    }
+
+    .box {
+      padding: 20px;
+      background: #7dd3fc;
+      border: 1px solid #0369a1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Flexbox Explained</h1>
+  <p>Flexbox is a CSS layout method for arranging items in a row or column.</p>
+
+  <h2>Main concepts</h2>
+  <ul>
+    <li><strong>Flex container:</strong> the parent with <code>display: flex</code>.</li>
+    <li><strong>Flex items:</strong> the direct children of the flex container.</li>
+    <li><strong>Main axis:</strong> the direction items are placed (row by default).</li>
+    <li><strong>Cross axis:</strong> perpendicular to the main axis.</li>
+  </ul>
+
+  <h2>Common properties</h2>
+  <ul>
+    <li><code>flex-direction</code> chooses row or column.</li>
+    <li><code>justify-content</code> aligns items along the main axis.</li>
+    <li><code>align-items</code> aligns items along the cross axis.</li>
+    <li><code>gap</code> adds space between items.</li>
+  </ul>
+
+  <h2>Example</h2>
+  <div class="demo">
+    <div class="box">Item 1</div>
+    <div class="box">Item 2</div>
+    <div class="box">Item 3</div>
+  </div>
+
+</body>
+</html>
