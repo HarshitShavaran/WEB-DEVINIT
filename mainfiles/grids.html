@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CSS Grid: A Practical Guide</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        .parents{
+            height: 100%;
+            width: 100%;
+            background-color: rgb(58, 66, 79);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 300px);
+            gap: 10px;
+            grid-column-start: 2;
+            grid-row-start: 1;
+            grid-template-areas: "header header header""sidebar content-1 content-1""sidebar content-2 content-3""footer footer footer";
+
+
+        }
+        .items{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6%;
+        }
+        .items1{
+            /* grid-column-start: 1;
+            grid-column-end: 4; */
+            grid-area: header;
+            background-color: rgb(120, 206, 177);
+        }
+        .items2{
+            /* grid-column-start: 2;
+            grid-column-end: 4; */
+            grid-area: sidebar;
+            background-color: rgb(243, 185, 185);
+        }
+        .items3{
+            /* grid-row-start: 2;
+            grid-row-end: 4; */
+            grid-area: content-1;
+            background-color: rgb(175, 229, 229);
+        }
+        .items4{
+            grid-area: content-2;
+            background-color: rgb(168, 223, 168);
+
+        }
+        .items5{
+            grid-area: content-3;
+            background-color: rgb(197, 252, 252);
+
+        }
+        .items6{
+            /* grid-column-start: 1;
+            grid-column-end: 4; */
+            grid-area: footer;
+            background-color: rgb(255, 208, 233);
+        }
+
+    </style>
+
+</head>
+<body>
+        <div class="parents">
+        <div class="items items1">header</div>
+        <div class="items items2">sidebar</div>
+        <div class="items items3">content-1</div>
+        <div class="items items4">content-2</div>
+        <div class="items items5">content-3</div>
+        <div class="items items6">footer</div>
+        </div>
+</body>
+</html>

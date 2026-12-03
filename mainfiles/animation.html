@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Flexbox Jumping Ball</title>
+	<style>
+		* { box-sizing: border-box; }
+
+		body {
+			min-height: 100vh;
+			margin: 0;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			background: #f1f5f9;
+		}
+
+		.box {
+			width: 320px;
+			height: 240px;
+			display: flex;
+			justify-content: center;
+			align-items: flex-end;
+			background: #dbeafe;
+		}
+
+		.ball {
+			width: 54px;
+			height: 54px;
+			margin-bottom: 8px;
+			border-radius: 50%;
+			background: radial-gradient(circle at 30% 25%, #fda4af, #e11d48 70%);
+			animation: jump 4s linear infinite ;
+		}
+
+		@keyframes jump {
+            0%{
+                transform: translateY(0);
+            }
+            25%{
+                transform:translateX(100px) ;
+            }
+            50%{
+                transform: translateY(-150px);
+            }
+            75%{
+                transform: translateX(-100px);
+            }
+            
+            100%{
+                transform: translateY(100);
+            }}
+	</style>
+</head>
+<body>
+	<div class="box">
+		<div class="ball"></div>
+	</div>
+</body>
+</html>
